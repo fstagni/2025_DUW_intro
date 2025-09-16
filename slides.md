@@ -9,7 +9,7 @@ theme: neversink
 neversink_string: "The 11th DIRAC Users' Workshop"
 ---
 
-# So, here we are, finally
+# So, what are we doing here?
 
 **Federico Stagni** <Email v="federico.stagni@cern.ch" />
 
@@ -63,9 +63,10 @@ title: rules
 
 - This is by all means an informal workshop
   - We are here to get things done
-- During the presentations you can intervene at any time, but you will need a microphone
-  - For questions, comments, critics, even jokes
+- During the presentations you can intervene at any time, for questions, comments, critics, even jokes
+  - But you will need a microphone because of those on Zoom
   - We do not have to absolutely stick presentations in the allocated time
+- During the hackathon parts, there's no Zoom (unless you want to, for specific reasons)
 - If you want to note something down for later, do the appropriate thing:
   - Make an issue in github, or
   - Make a github discussion, or
@@ -82,7 +83,7 @@ title: hacking
 
 :: title ::
 
-# What do we do during the hackathon parts
+# What we do in the hackathon parts
 
 :: content ::
 
@@ -94,6 +95,8 @@ Example of topics:
   - maybe it's for writing documentation
   - maybe it's about adding something to the CI
 - "Can we discuss about topic X?"
+- Let's use the certification setup to test "functionality Y"
+- ...something else (?)
 
 
 ---
@@ -105,7 +108,7 @@ title: experts
 
 :: title ::
 
-# **Main** Developers
+# **Main** DiracX developers
 
 :: content ::
 
@@ -113,7 +116,7 @@ title: experts
 - Alexandre
 - Ryun
 - me (Federico)
-- Andrei
+
 
 ---
 layout: top-title
@@ -124,13 +127,16 @@ title: whoareyou
 
 :: title ::
 
-# and who is everyone else?
+# A round of introductions
 
 :: content ::
 
 Please, now:
 - introduce yourself
-- say what you want to get from this workshop
-- if you are here to actively participate in the hackathon parts
-  - if you do, you can also say what are your expertise
- 
+- say, in general what you want to get from this workshop (why are you here?)
+- if you are here to *actively* participate in the hackathon parts
+  - what's the topic (or topics) you would like to work on?
+    - who (of the experts and/or developers) do you need?
+  - if you do **not** have a specific topic:
+    - what are your expertise?
+    - are you OK to be "assigned" a topic (with a mentor)?
